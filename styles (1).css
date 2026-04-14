@@ -1,0 +1,60 @@
+.contenedor {
+    margin-left: 30px;
+    display: flex;
+    gap: 30px;
+    border: 1px solid black;
+    margin-bottom: 50px;
+    
+}
+
+.caja-2 {
+    border-left: 1px solid black;
+    text-align: center;
+    margin-left: 200px;
+    display: flex;
+    flex-direction: column;
+   
+   
+
+    
+}
+
+.caja-3 {
+    border-left: 1px solid black;
+   display: flex;
+  gap: 30px
+  ;
+  margin-left: 90px;
+}
+
+.caja-4 {
+    border-left: 1px solid black;
+    margin-left: 130px;
+    
+}
+
+.contenedor-2 {
+    margin-left: 15px;
+    display: flex;
+    gap: 30px;
+    border: 1px solid black;
+    margin-bottom: 50px;
+}
+
+.caja-5 {
+  border-left: 1px solid black;
+   display: flex;
+  gap: 300px
+  ;
+ 
+}
+
+
+.periodo {
+  margin-left: 500px;
+}
+
+
+
+
+
